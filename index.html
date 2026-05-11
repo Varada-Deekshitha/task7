@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive World Population Map</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>🌍 Population Census</h2>
+
+        <p>
+            Interactive World Map Analytics
+        </p>
+
+        <input type="text" id="searchInput" placeholder="Search Country...">
+
+        <div class="country-details">
+
+            <h3 id="countryName">
+                Select a Country
+            </h3>
+
+            <p>
+                Population:
+                <span id="population">
+                    -
+                </span>
+            </p>
+
+            <p>
+                Region:
+                <span id="region">
+                    -
+                </span>
+            </p>
+
+            <p>
+                Capital:
+                <span id="capital">
+                    -
+                </span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- MAP -->
+
+    <div id="map"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
